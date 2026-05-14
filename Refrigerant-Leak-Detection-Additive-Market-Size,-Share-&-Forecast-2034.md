@@ -47,6 +47,7 @@ Application segments include Automotive Air Conditioning, Commercial HVAC System
 
 By End-User Industry:
 The end-user landscape includes Automotive Service Centers, HVAC Maintenance Providers, Industrial Facility Operators, and others. The HVAC Maintenance Providers account for the major share, leveraging these additives for routine inspections and repairs across diverse installations. The Industrial and Automotive sectors are rapidly emerging as key growth end-users, reflecting broader trends in equipment reliability and environmental compliance.
+
 Download FREE Sample Report: https://www.24chemicalresearch.com/download-sample/308319/refrigerant-leak-detection-additive-market
 
 Competitive Landscape: 
